@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Ledger",
+    "tagline": "Reconciles invoices and expenses against your books, nightly.",
+    "description": "Ledger pulls invoices and expense receipts from email and drive, matches them against your accounting ledger, flags mismatches over a threshold you set, and drops a daily reconciliation summary into Slack. Handles multi-currency and duplicate detection out of the box.",
+    "category": "Finance Ops",
+    "price": 49,
+    "throughput": "~1,200 line items / mo",
+    "rating": 4.8,
+    "deployments": 214
+  },
+  {
+    "name": "Frontdesk",
+    "tagline": "Triages support tickets and drafts first replies in your voice.",
+    "description": "Frontdesk reads incoming tickets, tags priority and category, drafts a reply matched to your tone guide, and escalates anything touching billing or churn risk straight to a human. Plugs into Zendesk, Intercom, or a shared inbox.",
+    "category": "Support",
+    "price": 39,
+    "throughput": "~400 tickets / mo",
+    "rating": 4.6,
+    "deployments": 331
+  },
+  {
+    "name": "Scout",
+    "tagline": "Qualifies inbound leads and enriches your CRM before your team touches them.",
+    "description": "Scout scores inbound leads against your ICP, enriches company and contact fields from public sources, and routes qualified leads to the right rep with a one-line brief. Disqualified leads get a polite auto-nurture sequence instead of silence.",
+    "category": "Sales",
+    "price": 59,
+    "throughput": "~800 leads / mo",
+    "rating": 4.7,
+    "deployments": 178
+  },
+  {
+    "name": "Minutes",
+    "tagline": "Turns meeting recordings into action items assigned to owners.",
+    "description": "Minutes joins or ingests recordings, produces a short summary, and extracts action items with an owner and due date guessed from context. Posts to the relevant project channel and creates tracker tickets for anything tagged 'build'.",
+    "category": "Scheduling",
+    "price": 29,
+    "throughput": "~60 meetings / mo",
+    "rating": 4.9,
+    "deployments": 402
+  },
+  {
+    "name": "Restock",
+    "tagline": "Watches inventory levels and follows up with suppliers before you run out.",
+    "description": "Restock monitors stock levels against reorder points, drafts purchase orders, and chases suppliers by email when a confirmation is overdue. Learns seasonal demand patterns after about six weeks of data.",
+    "category": "Operations",
+    "price": 45,
+    "throughput": "~150 SKUs tracked",
+    "rating": 4.5,
+    "deployments": 96
+  }
+]
